@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mega conn</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-card">
+          <p class="eyebrow">Mega Conexión</p>
+          <h1>Nombre de la agencia</h1>
+          <p class="brand-copy">
+            Logo
+          </p>
+        </div>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Contenido</h2>
+            <p>Elige el tipo de contenido que quieres visualizar.</p>
+          </div>
+          <div class="option-panel" id="sidebarButtons">
+          </div> 
+        </section>
+
+      </aside>
+
+      <main class="viewer">
+        <header class="viewer-toolbar">
+          <div>
+            <h2 id="viewerTitle">Promociones Vigentes</h2>
+          </div>
+
+        </header>
+
+        <div class="iframe-stage">
+          <iframe
+            id="megaFrame"
+            title="Vista Mega Conexión"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
